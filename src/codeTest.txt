@@ -1,0 +1,73 @@
+import { Component } from "@angular/core";
+import { CommonModule } from '@angular/common';
+
+
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [CommonModule],
+  template: `<div class="app-container">
+
+<div class="product-list">
+<div
+      *ngFor="let product of products"
+      class="product-item"
+      (click)="selectProduct(product)"
+    >
+      <img [src]="product.image" alt="{{ product.name }}" class="product-image" />
+      <button><h3>{{ product.name }}</h3></button>
+    </div>
+  </div>
+
+<!-- تفاصيل المنتج -->
+  <div class="product-details" *ngIf="selectedProduct">
+<div class="details-container">
+<img
+        [src]="selectedProduct.image"
+        alt="{{ selectedProduct.name }}"
+        class="details-image"
+      />
+      <h2>{{ selectedProduct.name }}</h2>
+      <p>{{ selectedProduct.description }}</p>
+
+      <!-- زر الإغلاق -->
+      <button class="details-close" (click)="closeDetails()">إغلاق</button>
+      
+    </div>
+  </div>
+</div>`,
+  styleUrls: ['./app.component.css']
+})
+
+export class AppComponent {
+  products = [
+    {
+      name: 'ساعة يد أنيقة',
+      image: 'assets/images/watch.jpg',
+      description: 'ساعة يد فاخرة مع حزام جلدي.'
+    },
+    {
+      name: 'هاتف ذكي حديث',
+      image: 'assets/images/phone.jpg',
+      description: 'هاتف ذكي بمواصفات عالية وشاشة كبيرة.'
+    },
+    {
+      name: 'سماعات لاسلكية',
+      image: 'assets/images/hphone.jpg',
+      description: 'سماعات أذن لاسلكية بجودة صوت ممتازة.'
+    }
+  ];
+  selectedProduct: any = null;
+  
+  // تحديد المنتج
+  selectProduct(product: any) {
+    this.selectedProduct = product;
+   
+  }
+
+  // إغلاق التفاصيل
+  closeDetails() {
+    this.selectedProduct = null;
+  }
+}

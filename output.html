@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Compiled Output</title>
+  <style>
+  </style>
+</head>
+<body>
+
+<div class=""app-container"" >
+
+
+
+
+  
+<div class=""product-list"" >
+
+  <div *ngFor="products" class=""product-item"" (click)()="selectProductproduct" >
+      
+      
+    <img [src]=""product.image"" alt=""{{ product.name }}"" class=""product-image"" ></img><button ><h3 >{{ product.name }}</h3></button></div></div><div class=""product-details"" *ngIf="selectedProduct" >
+
+  <div class=""details-container"" >
+
+      
+      
+
+      
+      
+      
+    <img [src]=""selectedProduct.image"" alt=""{{ selectedProduct.name }}"" class=""details-image"" ></img><h2 >{{ selectedProduct.name }}</h2><p >{{ selectedProduct.description }}</p><button class=""details-close"" (click)()="closeDetails" >إغلاق</button></div></div></div> <div class=""app-container"" >
+
+
+
+
+  
+<div class=""product-list"" >
+
+  <div *ngFor="products" class=""product-item"" (click)()="selectProductproduct" >
+      
+      
+    <img [src]=""product.image"" alt=""{{ product.name }}"" class=""product-image"" ></img><button ><h3 >{{ product.name }}</h3></button></div></div><div class=""product-details"" *ngIf="selectedProduct" >
+
+  <div class=""details-container"" >
+
+      
+      
+
+      
+      
+      
+    <img [src]=""selectedProduct.image"" alt=""{{ selectedProduct.name }}"" class=""details-image"" ></img><h2 >{{ selectedProduct.name }}</h2><p >{{ selectedProduct.description }}</p><button class=""details-close"" (click)()="closeDetails" >إغلاق</button></div></div></div> 
+  <script>
+// Unknown statement// Unknown statementdocument.addEventListener('DOMContentLoaded', () => {
+    root.innerHTML = `<div class=""app-container"" >
+
+
+
+
+  
+<div class=""product-list"" >
+
+  <div *ngFor="products" class=""product-item"" (click)()="selectProductproduct" >
+      
+      
+    <img [src]=""product.image"" alt=""{{ product.name }}"" class=""product-image"" ></img><button ><h3 >{{ product.name }}</h3></button></div></div><div class=""product-details"" *ngIf="selectedProduct" >
+
+  <div class=""details-container"" >
+
+      
+      
+
+      
+      
+      
+    <img [src]=""selectedProduct.image"" alt=""{{ selectedProduct.name }}"" class=""details-image"" ></img><h2 >{{ selectedProduct.name }}</h2><p >{{ selectedProduct.description }}</p><button class=""details-close"" (click)()="closeDetails" >إغلاق</button></div></div></div> `;
+  });
+
+export class AppComponent {
+  selectedProduct = null;
+  products = [{name='ساعة يد أنيقة' (STRING), image='assets/images/watch.jpg' (STRING), description='ساعة يد فاخرة مع حزام جلدي.' (STRING)}
+{name='هاتف ذكي حديث' (STRING), image='assets/images/phone.jpg' (STRING), description='هاتف ذكي بمواصفات عالية وشاشة كبيرة.' (STRING)}
+{name='سماعات لاسلكية' (STRING), image='assets/images/hphone.jpg' (STRING), description='سماعات أذن لاسلكية بجودة صوت ممتازة.' (STRING)}
+]; 
+  selectProduct() {
+    this
+    .
+    selectedProduct
+    =
+    product
+    ;
+  }
+  closeDetails() {
+    this
+    .
+    selectedProduct
+    =
+    null
+    ;
+  }
+}
+// Unknown statement// Unknown statementdocument.addEventListener('DOMContentLoaded', () => {
+    root.innerHTML = `<div class=""app-container"" >
+
+
+
+
+  
+<div class=""product-list"" >
+
+  <div *ngFor="products" class=""product-item"" (click)()="selectProductproduct" >
+      
+      
+    <img [src]=""product.image"" alt=""{{ product.name }}"" class=""product-image"" ></img><button ><h3 >{{ product.name }}</h3></button></div></div><div class=""product-details"" *ngIf="selectedProduct" >
+
+  <div class=""details-container"" >
+
+      
+      
+
+      
+      
+      
+    <img [src]=""selectedProduct.image"" alt=""{{ selectedProduct.name }}"" class=""details-image"" ></img><h2 >{{ selectedProduct.name }}</h2><p >{{ selectedProduct.description }}</p><button class=""details-close"" (click)()="closeDetails" >إغلاق</button></div></div></div> `;
+  });
+
+export class AppComponent {
+  selectedProduct = null;
+  products = [{name='ساعة يد أنيقة' (STRING), image='assets/images/watch.jpg' (STRING), description='ساعة يد فاخرة مع حزام جلدي.' (STRING)}
+{name='هاتف ذكي حديث' (STRING), image='assets/images/phone.jpg' (STRING), description='هاتف ذكي بمواصفات عالية وشاشة كبيرة.' (STRING)}
+{name='سماعات لاسلكية' (STRING), image='assets/images/hphone.jpg' (STRING), description='سماعات أذن لاسلكية بجودة صوت ممتازة.' (STRING)}
+]; 
+  selectProduct() {
+    this
+    .
+    selectedProduct
+    =
+    product
+    ;
+  }
+  closeDetails() {
+    this
+    .
+    selectedProduct
+    =
+    null
+    ;
+  }
+}
+  </script>
+</body>
+</html>
